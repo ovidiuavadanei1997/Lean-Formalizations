@@ -1,0 +1,75 @@
+name: Giant vortices build and audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      LEAN_NUM_THREADS: 2
+    defaults:
+      run:
+        shell: bash
+        working-directory: "Giant magnetic vortices"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Free hosted runner disk space
+        run: |
+          set -Eeuo pipefail
+          if [[ "${RUNNER_ENVIRONMENT:-}" == github-hosted ]]; then
+            sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+            sudo docker image prune --all --force > /dev/null || true
+          fi
+          df -h .
+          available_kib="$(df -Pk . | awk 'NR==2 {print $4}')"
+          test "$available_kib" -ge 20971520
+      - name: Install pinned elan
+        run: |
+          set -Eeuo pipefail
+          mkdir -p "$RUNNER_TEMP/giant-vortices-elan"
+          curl --fail --silent --show-error --location 'https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz' -o "$RUNNER_TEMP/giant-vortices-elan/elan.tar.gz"
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  '"$RUNNER_TEMP/giant-vortices-elan/elan.tar.gz" | sha256sum --check --strict
+          tar -xzf "$RUNNER_TEMP/giant-vortices-elan/elan.tar.gz" -C "$RUNNER_TEMP/giant-vortices-elan"
+          "$RUNNER_TEMP/giant-vortices-elan/elan-init" -y --no-modify-path --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Restore pinned dependency cache
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ~/.cache/mathlib
+          key: giant-vortices-build-${{ runner.os }}-${{ hashFiles('Giant magnetic vortices/lean-toolchain', 'Giant magnetic vortices/lake-manifest.json') }}
+          restore-keys: |
+            giant-vortices-build-${{ runner.os }}-${{ hashFiles('Giant magnetic vortices/lean-toolchain', 'Giant magnetic vortices/lake-manifest.json') }}
+            giant-vortices-comparator-${{ runner.os }}-${{ hashFiles('Giant magnetic vortices/lean-toolchain', 'Giant magnetic vortices/lake-manifest.json') }}
+      - name: Check release files, module inventory and metadata
+        run: |
+          set -Eeuo pipefail
+          python3 -B -c 'from scripts.audit import check_sources; check_sources()'
+          ruby -ryaml -rjson -e 'puts JSON.generate(YAML.safe_load(File.read("formalization.yaml")))' > "$RUNNER_TEMP/vortex-metadata.json"
+          python3 - "$RUNNER_TEMP/vortex-metadata.json" <<'PYTHON'
+          import sys, json
+          with open(sys.argv[1]) as f:
+              m = json.load(f)
+          with open('comparator.json') as f:
+              config = json.load(f)
+          names = ['Ovidiu-Neculai Avadanei', 'Wilhelm Schlag']
+          assert m['project']['authors'] == m['project']['responsible_maintainers'] == names
+          assert m['project']['license'] == 'Apache-2.0' and m['version'] == 'v0.4'
+          assert m['classification']['arxiv'] and m['classification']['msc2020']
+          assert m['automation']['methods'] and m['review']['status']
+          assert any(x['relationship'] == 'formalizes' for x in m['sources'])
+          assert [x['declaration'] for x in m['status']['main_results']] == config['theorem_names']
+          assert set(m['status']['axioms']) == set(config['permitted_axioms'])
+          PYTHON
+      - name: Fetch pinned dependencies and Mathlib artifacts
+        run: lake exe cache get
+      - name: Build the proof library and separate Challenge
+        run: |
+          set -Eeuo pipefail
+          lake build
+          lake build Challenge
+      - name: Verify all statements and axiom dependencies
+        run: python3 scripts/audit.py

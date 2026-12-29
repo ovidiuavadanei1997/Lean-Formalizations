@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Rigorous analysis of giant magnetic vortex strings"
+  description: >-
+    This Lean 4 formalization proves large-flux asymptotics for radially
+    minimizing Abelian Higgs vortices. For coupling in a compact interval
+    inside (0,4), it determines the magnetic radius through its constant
+    correction and the string tension through its square-root correction,
+    uniformly over all minimizers. The coefficients come from the unique
+    normalized planar interface. At critical coupling the dimensionless
+    tension equals the winding number exactly. At each fixed coupling it
+    also proves quantitative convergence of the centered profiles, level
+    positions and widths, Gaussian matching in the core overlap away from the origin and
+    exponential comparison on the superconducting side.
+  authors: ["Ovidiu-Neculai Avadanei", "Wilhelm Schlag"]
+  responsible_maintainers: ["Ovidiu-Neculai Avadanei", "Wilhelm Schlag"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Rigorous analysis of giant magnetic vortex strings"
+    authors: ["Ovidiu Avadanei", "Wilhelm Schlag"]
+    type: "paper"
+    id: "https://arxiv.org/abs/2609.19411"
+    relationship: "formalizes"
+    location: "Theorems 1.1 and 1.2 and the numbered results in Sections 2 through 12"
+    author_endorsement: "participated"
+    note: >-
+      Ovidiu-Neculai Avadanei directed the formalization and reviewed the
+      statements. The participation designation records his involvement and
+      does not claim separate endorsement of this release. The author-supplied
+      TeX revision includes the domain restriction in Definition 8.3.
+      Its SHA256 and all 53 statement digests appear in verification/results.json.
+      See docs/ERRATA-AND-DEVIATIONS.md for the precise readings.
+  - title: "Normal/superconducting transitions in Landau–Ginzburg theory"
+    authors: ["S. J. Chapman", "S. D. Howison", "J. B. McLeod", "J. R. Ockendon"]
+    type: "paper"
+    id: "Proceedings of the Royal Society of Edinburgh A 119 (1991), 117–124"
+    relationship: "background"
+    note: "The transition result used as Theorem 3.2 is proved internally."
+  - title: "Symmetric vortices for the Ginzburg–Landau equations of superconductivity and the nonlinear desingularization phenomenon"
+    authors: ["M. S. Berger", "Y. Y. Chen"]
+    type: "paper"
+    id: "Journal of Functional Analysis 82 (1989), 259–295"
+    relationship: "background"
+  - title: "Symmetric Chern–Simons–Higgs vortices"
+    authors: ["R. M. Chen", "D. Spirn"]
+    type: "paper"
+    id: "Communications in Mathematical Physics 285 (2009), 1005–1031"
+    relationship: "background"
+    note: "The direct argument for attainment in the radial class is part of Proposition 2.1."
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679"
+    relationship: "builds-on"
+  - id: "Ovidiu-Neculai Avadanei, Gallery waves, one-dimensional interval analysis"
+    relationship: "adapts"
+    note: "The local interval calculus adapts three generic constructions listed in NOTICE."
+  - id: "Ovidiu-Neculai Avadanei, Lagrangian clock barrier, linear ODE comparison"
+    relationship: "adapts"
+    note: "The coefficient comparison uses Mathlib's general Gronwall inequality."
+
+classification:
+  arxiv: ["math.AP"]
+  msc2020: ["35Q56", "34B40"]
+
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        AI agents wrote Lean statements, definitions and proof code,
+        responded to compiler diagnostics, assembled verification scripts
+        and performed statement and proof-route audits. Codex also prepared
+        the submission materials. An exhaustive historical model log is unavailable.
+    - method: "manual"
+      tool_setup: >-
+        Ovidiu-Neculai Avadanei set the mathematical targets, directed the proof strategies,
+        resolved interpretation questions and reviewed the Lean translations.
+  notes: "AI assistance was extensive. Separate agent checks are distinct from human peer review."
+
+status:
+  scope: >-
+    This repository contains the proof development for 53 numbered statements.
+    One comparison covers six theorems listed below. Four are numbered results,
+    and two give unique existence for quantities used in the main statements.
+    The others are checked by the separate library audit. Definitions and remarks
+    are not counted as additional results.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "GiantVortex.main_asymptotics"
+      file: "GiantVortex/Frozen/MainAsymptoticsV1.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      literature_dependencies: []
+    - declaration: "GiantVortex.asymptotic_shape"
+      file: "GiantVortex/Frozen/AsymptoticShapeV1.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      literature_dependencies: []
+    - declaration: "GiantVortex.radial_minimizer_exists"
+      file: "GiantVortex/Frozen/RadialMinimizerExistenceV1.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      literature_dependencies: []
+    - declaration: "GiantVortex.radialMagneticRadius_existsUnique"
+      file: "GiantVortex/Frozen/RadialMagneticRadiusExistenceV1.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      literature_dependencies: []
+    - declaration: "GiantVortex.interface_exists_unique"
+      file: "GiantVortex/Frozen/InterfaceTheoremV1.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      literature_dependencies: []
+    - declaration: "GiantVortex.PlanarEnergyLimits.surface_limit_well_defined"
+      file: "GiantVortex/Frozen/SurfaceEnergyLimitWellDefinedV1.lean"
+      comparator_config: "comparator.json"
+      sorry_count: 0
+      literature_dependencies: []
+
+fidelity:
+  divergences: >-
+    Lemma 4.3 fixes the exponent before choosing the threshold. Lemma 5.2
+    uses the constructed normalization. The regular-origin coefficient is
+    positive, Green kernel derivatives have one-sided traces, and the final
+    radius bound is eventual. Proof alternatives and the domain correction
+    are detailed in docs/ERRATA-AND-DEVIATIONS.md. Neither main theorem
+    takes radial attainment or an interface theorem as an unproved axiom.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Ovidiu-Neculai Avadanei (mathematical direction and statement review)"
+    - "OpenAI Codex agents (formal statement, definition and proof-route checks)"
+  notes: >-
+    Human review concerned the mathematics and statement translations.
+    There is no claim of independent human review of every Lean proof.
+    Six intentional Challenge holes are excluded from the proof counts.
+    The original library passed a Lean kernel replay before preparation
+    of this export. Palomar must verify the submitted commit independently.
+
+alignment:
+  namespace: "GiantVortex"
+  theorem_guide: "THEOREMS.md"
+  exact_type_checks: "verification/Statements.lean"
+  verification_instructions: "README.md"

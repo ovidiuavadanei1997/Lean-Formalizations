@@ -1,0 +1,17 @@
+Rigorous analysis of giant magnetic vortex strings
+Lean formalization and maintenance by Ovidiu-Neculai Avadanei and Wilhelm Schlag
+
+The mathematical paper is by Ovidiu Avadanei and Wilhelm Schlag. The
+manuscript is separate from this software and is not included in the release.
+For the software license see LICENSE. Existing source notices are retained.
+
+The general interval calculus in IntervalAbsolutelyContinuous,
+IntervalWeakDerivative and IntervalTrace adapts the author's Gallery waves
+work on absolutely continuous functions, weak derivatives and the average
+point estimate. LinearIVPPerturbation adapts the general Gronwall comparison
+argument from the author's Lagrangian clock work. These are local results
+with general analytic hypotheses. Neither prior project is a dependency.
+
+Lean and Mathlib are separate upstream projects. No compiler, build cache
+or vendored Mathlib source is included. Automation is described in
+formalization.yaml.

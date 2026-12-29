@@ -1,0 +1,537 @@
+{
+  "source": "https://arxiv.org/abs/2609.19411",
+  "author_source_sha256": "da2b81484f8648ad3a585cb595afaee3e3158c94d6038fc9b060685d5703009e",
+  "digest_rule": "UTF-8 TeX statement from the pinned author source, LF line breaks, with trailing LF characters removed.",
+  "results": [
+    {
+      "statement": "Theorem 1.1",
+      "label": "thm:main",
+      "title": "Sharp magnetic-radius and string-tension asymptotics",
+      "source_sha256": "b7c21d489593646047b25ac29205c90ce4777195c5276e6d505a5394c5ce0607",
+      "declaration": "GiantVortex.main_asymptotics",
+      "file": "GiantVortex/Frozen/MainAsymptoticsV1.lean",
+      "implementation": "GiantVortex.Internal.main_asymptotics_v1",
+      "proof_file": "GiantVortex/Internal/MainAsymptoticsProviderV1.lean"
+    },
+    {
+      "statement": "Theorem 1.2",
+      "label": "thm:asymptoticShape",
+      "title": "Asymptotic shape, level sets and endpoint tails",
+      "source_sha256": "892be6e7c77678fa9bb8e88aa861d9c6ad13fd1271f924d3ce4ac666dcd60cc8",
+      "declaration": "GiantVortex.asymptotic_shape",
+      "file": "GiantVortex/Frozen/AsymptoticShapeV1.lean",
+      "implementation": "GiantVortex.Internal.asymptotic_shape_v1",
+      "proof_file": "GiantVortex/Internal/AsymptoticShapeProviderV1.lean"
+    },
+    {
+      "statement": "Proposition 2.1",
+      "label": "prop:static",
+      "title": "Existence and qualitative properties of radial minimizers",
+      "source_sha256": "035f7139b77526622cc8b6e26af3d5abc406bcfb1c0ce14675a9279cde13db03",
+      "declaration": "GiantVortex.radial_minimizer_exists",
+      "file": "GiantVortex/Frozen/RadialMinimizerExistenceV1.lean",
+      "implementation": "GiantVortex.Internal.radial_minimizer_exists_v1",
+      "proof_file": "GiantVortex/Internal/RadialMinimizerExistenceProviderV1.lean"
+    },
+    {
+      "statement": "Theorem 3.2",
+      "label": "thm:CHMO",
+      "title": "Cited CHMO transition-layer existence, uniqueness and monotonicity",
+      "source_sha256": "a287673dd358fbd6f5fc87f5f06f5548d8d36cc14bbe9db40d671feb791b2cbe",
+      "declaration": "GiantVortex.chmo_transition_layer",
+      "file": "GiantVortex/Frozen/CHMOTheoremV1.lean",
+      "implementation": "GiantVortex.Internal.chmo_transition_layer_v1",
+      "proof_file": "GiantVortex/Internal/CHMOTheoremProviderV1.lean"
+    },
+    {
+      "statement": "Theorem 3.3",
+      "label": "thm:interface",
+      "title": "Normalized interface existence, uniqueness, monotonicity and Hamiltonian",
+      "source_sha256": "e02fbd560621ef8e43867930a9f521addfe5754c86152cf3982f553a404b904d",
+      "declaration": "GiantVortex.interface_exists_unique",
+      "file": "GiantVortex/Frozen/InterfaceTheoremV1.lean",
+      "implementation": "GiantVortex.Internal.interface_exists_unique_v1",
+      "proof_file": "GiantVortex/Internal/InterfaceProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 3.4",
+      "label": "lem:interfaceUniformTails",
+      "title": "Parameter-uniform interface tails and continuous dependence",
+      "source_sha256": "d9555f41d7843b888050e0b21a0ee21b189eb81dff6325dbe616eee01b12df93",
+      "declaration": "GiantVortex.interface_uniform_tails",
+      "file": "GiantVortex/Frozen/InterfaceUniformTailsV1.lean",
+      "implementation": "GiantVortex.Internal.interface_uniform_tails_v1",
+      "proof_file": "GiantVortex/Internal/InterfaceUniformTailsProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 3.5",
+      "label": "lem:rightstable",
+      "title": "Right stable subspace of the interface linearization",
+      "source_sha256": "393596e165a87dc1393ba65326608970af44fbbcc58655884be5775b749ee815",
+      "declaration": "GiantVortex.interface_right_stable",
+      "file": "GiantVortex/Frozen/InterfaceRightStableV1.lean",
+      "implementation": "GiantVortex.Internal.interface_right_stable_v1",
+      "proof_file": "GiantVortex/Internal/InterfaceRightStableProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 3.6",
+      "label": "lem:leftline",
+      "title": "Normalized recessive line at the left endpoint",
+      "source_sha256": "574f0e49dfa4830352df13bdf557c7a4320b9403e886033ca680cd2a8d7cf456",
+      "declaration": "GiantVortex.interface_left_line",
+      "file": "GiantVortex/Frozen/InterfaceLeftLineV1.lean",
+      "implementation": "GiantVortex.Internal.interface_left_line_v1",
+      "proof_file": "GiantVortex/Internal/InterfaceLeftLineProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 3.7",
+      "label": "lem:boundedInterfaceKernel",
+      "title": "Bounded interface kernel consists of translations",
+      "source_sha256": "ee4c06999dccc7329b8665a162e49c00e17bb1fe161857c922648cd25159388a",
+      "declaration": "GiantVortex.bounded_interface_kernel",
+      "file": "GiantVortex/Frozen/BoundedInterfaceKernelV1.lean",
+      "implementation": "GiantVortex.Internal.bounded_interface_kernel_v1",
+      "proof_file": "GiantVortex/Internal/BoundedInterfaceKernelProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 3.8",
+      "label": "lem:BPSkernel",
+      "title": "Trivial normalized kernel at the BPS point",
+      "source_sha256": "642b748feaf47a74be916f89c7676fa937cb7bcb5aba3448a615a58e3910e45d",
+      "declaration": "GiantVortex.interface_bps_kernel",
+      "file": "GiantVortex/Frozen/InterfaceBPSKernelV1.lean",
+      "implementation": "GiantVortex.Internal.interface_bps_kernel_v1",
+      "proof_file": "GiantVortex/Internal/InterfaceBPSKernelProviderV1.lean"
+    },
+    {
+      "statement": "Proposition 3.9",
+      "label": "prop:nearBPS",
+      "title": "Nondegeneracy and uniform maximal matching rank",
+      "source_sha256": "3fa77f902546119a258f2702e9b5f3930a8561ddcdc6ba51736ffe4a9a10e3de",
+      "declaration": "GiantVortex.interface_matching",
+      "file": "GiantVortex/Frozen/InterfaceMatchingV1.lean",
+      "implementation": "GiantVortex.Internal.interface_matching_v1",
+      "proof_file": "GiantVortex/Internal/InterfaceMatchingProviderV1.lean"
+    },
+    {
+      "statement": "Proposition 4.1",
+      "label": "prop:coarseloc",
+      "title": "Coarse localization of the magnetic radius",
+      "source_sha256": "4a81edf14da0f3b59e41a5d25090db674f484079b4e3c219cbe46b097958399b",
+      "declaration": "GiantVortex.coarse_radius_localization",
+      "file": "GiantVortex/Frozen/CoarseRadiusLocalizationV1.lean",
+      "implementation": "GiantVortex.Internal.coarse_radius_localization_v1",
+      "proof_file": "GiantVortex/Internal/CoarseRadiusLocalizationProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 4.2",
+      "label": "lem:coreGaussianBarrier",
+      "title": "Gaussian barrier in the magnetic core",
+      "source_sha256": "713c09bc1d9ba368ed7ddcf0f1758d6a636fa74d09a03221d68b091ebc355ad7",
+      "declaration": "GiantVortex.core_gaussian_barrier",
+      "file": "GiantVortex/Frozen/CoreGaussianBarrierV1.lean",
+      "implementation": "GiantVortex.Internal.core_gaussian_barrier_v1",
+      "proof_file": "GiantVortex/Internal/CoreGaussianBarrierProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 4.3",
+      "label": "lem:clearingout",
+      "title": "Clearing-out and core estimates",
+      "source_sha256": "5eb2de6f185d78c03ac075a6773a594d5ac3b65c96388b4819cf87d67ac736b2",
+      "declaration": "GiantVortex.core_clearing_out",
+      "file": "GiantVortex/Frozen/CoreClearingOutV1.lean",
+      "implementation": "GiantVortex.Internal.core_clearing_out_v1",
+      "proof_file": "GiantVortex/Internal/CoreClearingOutProviderV1.lean"
+    },
+    {
+      "statement": "Corollary 4.5",
+      "label": "inventory:cor-fixed-clearingout",
+      "title": "Fixed clearing-out estimate",
+      "source_sha256": "e3f6800cf5a58ee38a6019e60b411eb19afc43e7c1a428190bc2003717cdd386",
+      "declaration": "GiantVortex.fixed_core_clearing_out",
+      "file": "GiantVortex/Frozen/FixedCoreClearingOutV1.lean",
+      "implementation": "GiantVortex.Internal.fixed_core_clearing_out_v1",
+      "proof_file": "GiantVortex/Internal/FixedCoreClearingOutProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 4.6",
+      "label": "lem:fixedWindowMagnetic",
+      "title": "Fixed-window magnetic estimates",
+      "source_sha256": "8275716d18938ff0096935908a0d1aae65a20c641c0d79249effa2b5ba279dcb",
+      "declaration": "GiantVortex.fixed_window_magnetic",
+      "file": "GiantVortex/Frozen/FixedWindowMagneticV1.lean",
+      "implementation": "GiantVortex.Internal.fixed_window_magnetic_v1",
+      "proof_file": "GiantVortex/Internal/FixedWindowMagneticProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 4.7",
+      "label": "lem:rightEndpointCompact",
+      "title": "Superconducting endpoint for compactness limits",
+      "source_sha256": "cb3621b2a04189be41b0e6c0bfb0dcf4c771f205fd6f84a1ca51ca2b20a379ad",
+      "declaration": "GiantVortex.right_endpoint_compact",
+      "file": "GiantVortex/Frozen/RightEndpointCompactV1.lean",
+      "implementation": "GiantVortex.Internal.right_endpoint_compact_v1",
+      "proof_file": "GiantVortex/Internal/RightEndpointCompactProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 4.8",
+      "label": "lem:qualitativeBoundary",
+      "title": "Qualitative centered convergence to the interface",
+      "source_sha256": "037791ac73f1289aa0306abcdf2eb2eba92195edb55832f3d624e45b792c7059",
+      "declaration": "GiantVortex.qualitative_boundary_convergence",
+      "file": "GiantVortex/Frozen/QualitativeBoundaryV1.lean",
+      "implementation": "GiantVortex.Internal.qualitative_boundary_v1",
+      "proof_file": "GiantVortex/Internal/QualitativeBoundaryProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 5.1",
+      "label": "lem:trueOverlapEstimates",
+      "title": "Coefficients in the true radial overlap equation",
+      "source_sha256": "eb30272a0e41c76d59d7de426fc4e1c7a91e705b9aa55a04015d70f6a56aec86",
+      "declaration": "GiantVortex.true_overlap_estimates",
+      "file": "GiantVortex/Frozen/TrueOverlapEstimatesV1.lean",
+      "implementation": "GiantVortex.Internal.true_overlap_estimates_v1",
+      "proof_file": "GiantVortex/Internal/TrueOverlapEstimatesProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 5.2",
+      "label": "lem:finiteWeberFrame",
+      "title": "Finite radial Weber frame and WKB estimates",
+      "source_sha256": "dd29a70eaf9b108a97e6eb8984f8c2b836bc6b793fbad90726244633870cc148",
+      "declaration": "GiantVortex.finite_weber_frame",
+      "file": "GiantVortex/Frozen/FiniteWeberFrameV1.lean",
+      "implementation": "GiantVortex.Internal.finite_weber_frame_v1",
+      "proof_file": "GiantVortex/Internal/FiniteWeberFrameProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 5.3",
+      "label": "lem:recessiveSelection",
+      "title": "Origin regularity selects the recessive branch",
+      "source_sha256": "166f3192a7fb16e51a08c597a1584af04c296c04016e3939f22d0fbdc1730e87",
+      "declaration": "GiantVortex.recessive_selection",
+      "file": "GiantVortex/Frozen/RecessiveSelectionV1.lean",
+      "implementation": "GiantVortex.Internal.recessive_selection_v1",
+      "proof_file": "GiantVortex/Internal/RecessiveSelectionProviderV1.lean"
+    },
+    {
+      "statement": "Proposition 5.4",
+      "label": "prop:coreWKB",
+      "title": "Core Weber asymptotics under a coefficient-convergence premise",
+      "source_sha256": "43aae380f869748e30d30e62176dff0f3bba6a0f8f40b89d3f6526f326e34377",
+      "declaration": "GiantVortex.core_weber_asymptotics",
+      "file": "GiantVortex/Frozen/CoreWKBV1.lean",
+      "implementation": "GiantVortex.Internal.core_weber_asymptotics_v1",
+      "proof_file": "GiantVortex/Internal/CoreWKBProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 6.1",
+      "label": "lem:webermatching",
+      "title": "Weber matching for a perturbed scalar equation",
+      "source_sha256": "1ceb14a0d2d7c65c987a2d996ced04c93b3fd4ae984566f0241d62c50c843dad",
+      "declaration": "GiantVortex.weber_matching",
+      "file": "GiantVortex/Frozen/WeberMatchingV1.lean",
+      "implementation": "GiantVortex.Internal.weber_matching_v1",
+      "proof_file": "GiantVortex/Internal/WeberMatchingProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 6.4",
+      "label": "lem:leftProjection",
+      "title": "Convergence of finite left Weber projections",
+      "source_sha256": "ea9b5998305d90ff85b1a4b314b887786d3763d7a51daebe8a2d5eafb2cd9d94",
+      "declaration": "GiantVortex.left_weber_projection",
+      "file": "GiantVortex/Frozen/LeftProjectionV1.lean",
+      "implementation": "GiantVortex.Internal.left_weber_projection_v1",
+      "proof_file": "GiantVortex/Internal/LeftProjectionProviderV1.lean"
+    },
+    {
+      "statement": "Corollary 6.5",
+      "label": "cor:leftCoefficientMatching",
+      "title": "Identification of the left matching coefficient",
+      "source_sha256": "583d9c0206e9fcb4ef05554e3ea80c08d2c7ae6f8032cfaf25cd0140246141aa",
+      "declaration": "GiantVortex.left_coefficient_matching",
+      "file": "GiantVortex/Frozen/LeftCoefficientMatchingV1.lean",
+      "implementation": "GiantVortex.Internal.left_coefficient_matching_v1",
+      "proof_file": "GiantVortex/Internal/LeftCoefficientMatchingProviderV1.lean"
+    },
+    {
+      "statement": "Proposition 7.1",
+      "label": "prop:righttail",
+      "title": "Positive exponential coefficients in the interface right tail",
+      "source_sha256": "2bdd72b40e3609ecffa1d98c84600cbb6e32abf581a2e9b178566e4a6a719eab",
+      "declaration": "GiantVortex.interface_right_tail_asymptotics",
+      "file": "GiantVortex/Frozen/InterfaceRightTailAsymptoticsV1.lean",
+      "implementation": "GiantVortex.Internal.interface_right_tail_asymptotics_v1",
+      "proof_file": "GiantVortex/Internal/InterfaceRightTailAsymptoticsProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 8.1",
+      "label": "lem:exteriorEntry",
+      "title": "Uniform entry estimates for exterior tails",
+      "source_sha256": "7fe53a3e8f03ff6e257e2d76086224c517056ff3eb6a8119703af175cc5f03a3",
+      "declaration": "GiantVortex.exterior_entry",
+      "file": "GiantVortex/Frozen/ExteriorEntryV1.lean",
+      "implementation": "GiantVortex.Internal.exterior_entry_v1",
+      "proof_file": "GiantVortex/Internal/ExteriorEntryProviderV1.lean"
+    },
+    {
+      "statement": "Proposition 8.2",
+      "label": "prop:exteriorBessel",
+      "title": "Exterior Bessel Volterra contraction and actual-vortex coefficients",
+      "source_sha256": "101c0975ad1c414bb26d3942f9f99c4ef8297fcfad4bf1c86be641b6caf31e39",
+      "declaration": "GiantVortex.exterior_bessel",
+      "file": "GiantVortex/Frozen/ExteriorBesselV1.lean",
+      "implementation": "GiantVortex.Internal.exterior_bessel_v1",
+      "proof_file": "GiantVortex/Internal/ExteriorBesselProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 8.4",
+      "label": "lem:saturatingBesselComparison",
+      "title": "Saturating global comparison of Bessel and planar tails",
+      "source_sha256": "abc50c66d25b4e3c1fc1701f5ea026c4a3abf2eb19aa69da8bb49e68a96c5626",
+      "declaration": "GiantVortex.saturating_bessel_comparison",
+      "file": "GiantVortex/Frozen/SaturatingBesselComparisonV1.lean",
+      "implementation": "GiantVortex.Internal.saturating_bessel_comparison_v1",
+      "proof_file": "GiantVortex/Internal/SaturatingBesselComparisonProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 8.5",
+      "label": "lem:rightTailManifold",
+      "title": "Two-parameter manifold of radial and planar right tails",
+      "source_sha256": "7512254f09c4d66f26995cf0ce7bfc7ec661d91d0dedbd577148534d08481af0",
+      "declaration": "GiantVortex.right_tail_manifold",
+      "file": "GiantVortex/Frozen/RightTailManifoldV1.lean",
+      "implementation": "GiantVortex.Internal.right_tail_manifold_v1",
+      "proof_file": "GiantVortex/Internal/RightTailManifoldProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 9.1",
+      "label": "lem:scalingVirial",
+      "title": "Virial identity from minimizer dilation",
+      "source_sha256": "881216353ba3d9f96c16d2174928ec62712f8babcbceb3196e5f03c3730a1c59",
+      "declaration": "GiantVortex.scaling_virial",
+      "file": "GiantVortex/Frozen/ScalingVirialV1.lean",
+      "implementation": "GiantVortex.Internal.scaling_virial_v1",
+      "proof_file": "GiantVortex/Internal/ScalingVirialProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 9.2",
+      "label": "lem:exactReducedDensities",
+      "title": "Exact reduced energy, virial and interface surface identities",
+      "source_sha256": "203ab3b973f71f388c182481c9fff95261496f127725ca8c28f4412898e0856f",
+      "declaration": "GiantVortex.exact_reduced_densities",
+      "file": "GiantVortex/Frozen/ExactReducedDensitiesV1.lean",
+      "implementation": "GiantVortex.Internal.exact_reduced_densities_v1",
+      "proof_file": "GiantVortex/Internal/ExactReducedDensitiesProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 9.3",
+      "label": "lem:coreCaccioppoli",
+      "title": "Core Caccioppoli bounds",
+      "source_sha256": "4f6b992a78e2bfc7493ebfa90dc505c85c29ee2d7a452c51838add7586e1ead6",
+      "declaration": "GiantVortex.core_caccioppoli",
+      "file": "GiantVortex/Frozen/CoreCaccioppoliV1.lean",
+      "implementation": "GiantVortex.Internal.core_caccioppoli_v1",
+      "proof_file": "GiantVortex/Internal/CoreCaccioppoliProviderV1.lean"
+    },
+    {
+      "statement": "Corollary 9.4",
+      "label": "cor:bulkExpansion",
+      "title": "Bulk density expansion at logarithmic cutoffs",
+      "source_sha256": "eb2fde27b119fe280df237c6c3d63f3f11979f167da547f2317232d462d9fcc1",
+      "declaration": "GiantVortex.bulk_expansion",
+      "file": "GiantVortex/Frozen/BulkExpansionV1.lean",
+      "implementation": "GiantVortex.Internal.bulk_expansion_v1",
+      "proof_file": "GiantVortex/Internal/BulkExpansionProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 9.5",
+      "label": "lem:preliminaryBoundaryExterior",
+      "title": "Qualitative boundary/exterior density comparison",
+      "source_sha256": "8d4d17b7b734ed29713a13595a7f6385d78c82a381c312795d15e51b4f15f3e5",
+      "declaration": "GiantVortex.preliminary_boundary_exterior",
+      "file": "GiantVortex/Frozen/PreliminaryBoundaryExteriorV1.lean",
+      "implementation": "GiantVortex.Internal.preliminary_boundary_exterior_v1",
+      "proof_file": "GiantVortex/Internal/PreliminaryBoundaryExteriorProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 9.6",
+      "label": "lem:preliminaryLocalization",
+      "title": "Bounded-error localization before quantitative comparison",
+      "source_sha256": "c66a529b75e2a0b65f60de10ce84478f5325ee2299f4f95402c235ac633902c0",
+      "declaration": "GiantVortex.preliminary_radius_localization",
+      "file": "GiantVortex/Frozen/PreliminaryRadiusLocalizationV1.lean",
+      "implementation": "GiantVortex.Internal.preliminary_radius_localization_v1",
+      "proof_file": "GiantVortex/Internal/PreliminaryRadiusLocalizationProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 10.1",
+      "label": "lem:boundaryResidual",
+      "title": "Difference equation and radial boundary residual",
+      "source_sha256": "ce9862419db339a1f86fddb6afe0aa5e6de2f64a54650c18c59bf0f1b8cb4573",
+      "declaration": "GiantVortex.boundary_residual",
+      "file": "GiantVortex/Frozen/BoundaryResidualV1.lean",
+      "implementation": "GiantVortex.Internal.boundary_residual_v1",
+      "proof_file": "GiantVortex/Internal/BoundaryResidualProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 10.2",
+      "label": "lem:finiteWindowLinearEstimate",
+      "title": "Finite-window linear estimate with projected endpoint data",
+      "source_sha256": "deb72e39693c0232a1c58b6ac39f8dbbfcacb4fe39656c2828c53c8cce1e9895",
+      "declaration": "GiantVortex.interface_finite_window_estimate",
+      "file": "GiantVortex/Frozen/InterfaceFiniteWindowEstimateV1.lean",
+      "implementation": "GiantVortex.Internal.interface_finite_window_estimate_v1",
+      "proof_file": "GiantVortex/Internal/InterfaceFiniteWindowEstimateProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 10.3",
+      "label": "lem:regularOriginLogDerivative",
+      "title": "Logarithmic derivative of the regular-origin scalar solution",
+      "source_sha256": "09309da00aeb6dbba9ad4ed0e4531ac1987fbf0615925b48245b973f4922ceb4",
+      "declaration": "GiantVortex.regular_origin_comparison",
+      "file": "GiantVortex/Frozen/RegularOriginComparisonV1.lean",
+      "implementation": "GiantVortex.Internal.regular_origin_comparison_v1",
+      "proof_file": "GiantVortex/Internal/RegularOriginComparisonProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 10.5",
+      "label": "lem:regularOriginMixedGreen",
+      "title": "Mixed left Green operators and comparison estimates",
+      "source_sha256": "c2cd16a12ac83b86c03735e24b2bd8b2e23535f4c57bcc0ac5139fa5fda69169",
+      "declaration": "GiantVortex.regular_origin_mixed_green",
+      "file": "GiantVortex/Frozen/RegularOriginMixedGreenV1.lean",
+      "implementation": "GiantVortex.Internal.regular_origin_mixed_green_v1",
+      "proof_file": "GiantVortex/Internal/RegularOriginMixedGreenProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 10.6",
+      "label": "lem:leftNonlinearChart",
+      "title": "Nonlinear left trace chart",
+      "source_sha256": "ed09fe06627874ac8f15a470482a13faa353173e4364f8ed56dce9b54a67b7a2",
+      "declaration": "GiantVortex.nonlinear_left_trace_chart",
+      "file": "GiantVortex/Frozen/NonlinearLeftTraceChartV1.lean",
+      "implementation": "GiantVortex.Internal.nonlinear_left_trace_chart_v1",
+      "proof_file": "GiantVortex/Internal/NonlinearLeftTraceChartProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 10.7",
+      "label": "lem:physicalEndpointDiscrepancy",
+      "title": "Endpoint discrepancy for the physical vortex",
+      "source_sha256": "920e5fe0318808fe77181eefbb90989b29acad0992e0b5557457a37837ea8510",
+      "declaration": "GiantVortex.physical_endpoint_discrepancy",
+      "file": "GiantVortex/Frozen/PhysicalEndpointDiscrepancyV1.lean",
+      "implementation": "GiantVortex.Internal.physical_endpoint_discrepancy_v1",
+      "proof_file": "GiantVortex/Internal/PhysicalEndpointDiscrepancyProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 10.8",
+      "label": "lem:physicalNoGrowingChart",
+      "title": "Physical no-growing left trace chart",
+      "source_sha256": "68fd2d2aa1348ff5d8f6ae303f68c596482cb005d8782afd06249d327289b21e",
+      "declaration": "GiantVortex.physical_no_growing_chart",
+      "file": "GiantVortex/Frozen/PhysicalNoGrowingChartV1.lean",
+      "implementation": "GiantVortex.Internal.physical_no_growing_chart_v1",
+      "proof_file": "GiantVortex/Internal/PhysicalNoGrowingChartProviderV1.lean"
+    },
+    {
+      "statement": "Corollary 10.9",
+      "label": "cor:leftEndpointResidual",
+      "title": "Projected left endpoint residual estimate",
+      "source_sha256": "3361093533825cb1d8c297ce52b9ae29a68a815284fe3e5246600cee878a03ff",
+      "declaration": "GiantVortex.left_endpoint_residual",
+      "file": "GiantVortex/Frozen/LeftEndpointResidualV1.lean",
+      "implementation": "GiantVortex.Internal.left_endpoint_residual_v1",
+      "proof_file": "GiantVortex/Internal/LeftEndpointResidualProviderV1.lean"
+    },
+    {
+      "statement": "Corollary 10.10",
+      "label": "cor:rightEndpointResidual",
+      "title": "Projected right endpoint residual estimate",
+      "source_sha256": "cec097970ecd077b27cc9559b636357c234927c834a82cbba19f41e227ecbc48",
+      "declaration": "GiantVortex.right_endpoint_residual",
+      "file": "GiantVortex/Frozen/RightEndpointResidualV1.lean",
+      "implementation": "GiantVortex.Internal.right_endpoint_residual_v1",
+      "proof_file": "GiantVortex/Internal/RightEndpointResidualProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 10.11",
+      "label": "lem:fixedWindowQuantRate",
+      "title": "Quantitative rate on every fixed window",
+      "source_sha256": "7e6369ae1c92932d2867a6642fc756a3015425d550aab57bb7a60542db95e15c",
+      "declaration": "GiantVortex.fixed_window_quant_rate",
+      "file": "GiantVortex/Frozen/FixedWindowQuantRateV1.lean",
+      "implementation": "GiantVortex.Internal.fixed_window_quant_rate_v1",
+      "proof_file": "GiantVortex/Internal/FixedWindowQuantRateProviderV1.lean"
+    },
+    {
+      "statement": "Theorem 10.12",
+      "label": "thm:boundaryconvergence",
+      "title": "Parameter-uniform quantitative boundary convergence",
+      "source_sha256": "a085753cbd917c2a73d1466dca0bf5d46cb6af10e418d41242b1039e68f7e3f7",
+      "declaration": "GiantVortex.boundary_convergence",
+      "file": "GiantVortex/Frozen/BoundaryConvergenceV1.lean",
+      "implementation": "GiantVortex.Internal.boundary_convergence_v1",
+      "proof_file": "GiantVortex/Internal/BoundaryConvergenceProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 11.1",
+      "label": "lem:leftQuantTailPropagation",
+      "title": "Propagation of quantitative comparison through the left tail",
+      "source_sha256": "f101437b709df4ee76681bf1352740b923db1b847f346c03976d309f7a63b14c",
+      "declaration": "GiantVortex.left_quant_tail_propagation",
+      "file": "GiantVortex/Frozen/LeftQuantTailPropagationV1.lean",
+      "implementation": "GiantVortex.Internal.left_quant_tail_propagation_v1",
+      "proof_file": "GiantVortex/Internal/LeftQuantTailPropagationProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 11.2",
+      "label": "lem:rightQuantTailPropagation",
+      "title": "Propagation of quantitative comparison through the right tail",
+      "source_sha256": "87579d5edbdbfa897aefc8988aec1a3128ba6a2222114ebf73c8bfdc3806da64",
+      "declaration": "GiantVortex.right_quant_tail_propagation",
+      "file": "GiantVortex/Frozen/RightQuantTailPropagationV1.lean",
+      "implementation": "GiantVortex.Internal.right_quant_tail_propagation_v1",
+      "proof_file": "GiantVortex/Internal/RightQuantTailPropagationProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 12.1",
+      "label": "lem:boundaryExteriorEnergy",
+      "title": "Bounded-error boundary and exterior density comparison",
+      "source_sha256": "64c19562a23c285bc32d37dc4117b611e1106c3ab657a42bfba769d6afb2279f",
+      "declaration": "GiantVortex.boundary_exterior_energy",
+      "file": "GiantVortex/Frozen/BoundaryExteriorEnergyV1.lean",
+      "implementation": "GiantVortex.Internal.boundary_exterior_energy_v1",
+      "proof_file": "GiantVortex/Internal/BoundaryExteriorEnergyProviderV1.lean"
+    },
+    {
+      "statement": "Lemma 12.2",
+      "label": "lem:cutoffcancel",
+      "title": "Cancellation of the artificial splitting point",
+      "source_sha256": "d5db0c6bfa47109330c3734c1b653561296ecf562b7df8816b7297592b8530ed",
+      "declaration": "GiantVortex.cutoff_cancellation",
+      "file": "GiantVortex/Frozen/CutoffCancellationV1.lean",
+      "implementation": "GiantVortex.Internal.cutoff_cancellation_v1",
+      "proof_file": "GiantVortex/Internal/CutoffCancellationProviderV1.lean"
+    },
+    {
+      "statement": "Proposition 12.3",
+      "label": "prop:energyreduction",
+      "title": "Reduced energy and first-variation identities with bounded error",
+      "source_sha256": "cda4734be8cd8db0d0e842b559fc34a79ebc21480f9b2c529b81c53809f14c01",
+      "declaration": "GiantVortex.energy_reduction",
+      "file": "GiantVortex/Frozen/EnergyReductionV1.lean",
+      "implementation": "GiantVortex.Internal.energy_reduction_v1",
+      "proof_file": "GiantVortex/Internal/EnergyReductionProviderV1.lean"
+    },
+    {
+      "statement": "Corollary 12.4",
+      "label": "cor:sharploc",
+      "title": "Sharp comparison of the magnetic radius with the reduced zero",
+      "source_sha256": "9eedc9abf9dff723caf90ce57610213ba00a06f05ac4010ed55efc005064c75b",
+      "declaration": "GiantVortex.sharp_localization",
+      "file": "GiantVortex/Frozen/SharpLocalizationV1.lean",
+      "implementation": "GiantVortex.Internal.sharp_localization_v1",
+      "proof_file": "GiantVortex/Internal/SharpLocalizationProviderV1.lean"
+    }
+  ]
+}

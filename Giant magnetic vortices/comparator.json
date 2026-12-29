@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GiantVortex.main_asymptotics",
+    "GiantVortex.asymptotic_shape",
+    "GiantVortex.radial_minimizer_exists",
+    "GiantVortex.radialMagneticRadius_existsUnique",
+    "GiantVortex.interface_exists_unique",
+    "GiantVortex.PlanarEnergyLimits.surface_limit_well_defined"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
